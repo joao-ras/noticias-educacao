@@ -1,4 +1,5 @@
 // Dados de exemplo - Em produção, isso viria de uma API
+/*
 const newsData = [
     {
         id: 1,
@@ -91,7 +92,7 @@ const newsData = [
         date: "2024-01-15"
     }
 ];
-
+*/
 // Elementos DOM
 const newsContainer = document.getElementById('newsContainer');
 const loadingElement = document.getElementById('loading');
